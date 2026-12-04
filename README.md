@@ -6,16 +6,15 @@ and GitHub Pages serves the folder as it is.
 ## Structure
 
 ```
-index.html          home: intro, quick race, quick facts, section cards, latest news
+index.html          home: intro, section cards, quick facts, latest news
 projects.html       research projects, thesis and models built from scratch
 experience.html     work, education, skills, awards
 about.html          the story, from the pool to the pipeline
-race.html           full race: name, cap colour, local leaderboard, method and charts
+race.html           the race (linked from Projects, not in the nav): name, cap colour, local leaderboard, method and charts
 css/style.css       all styles; colour tokens for light and "Pool at night"
 js/theme.js         Auto / Light / Night switch
 js/swimmer.js       scroll swimmer on the inner pages
-js/race-model.js    shared race model (used by both race scripts)
-js/race-quick.js    "Can you beat my 24.59?" on the home page
+js/race-model.js    race model (used by race-full.js)
 js/race-full.js     game logic and charts for race.html
 img/                photos (cropped, compressed, metadata removed) and favicon
 cv/                 CV for the download link

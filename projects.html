@@ -24,7 +24,6 @@
         <a href="projects.html" aria-current="page">Projects</a>
         <a href="experience.html">Experience</a>
         <a href="about.html">About</a>
-        <a href="race.html">Race</a>
         <a href="#contact">Contact</a>
         <a class="cv" href="cv/Nikola_Popadic_CV.pdf" download>CV</a>
         <span class="theme" role="group" aria-label="Colour theme">
@@ -52,7 +51,7 @@
       <div class="container">
         <span class="eyebrow">Projects</span>
         <h1>Things I built.</h1>
-        <p>Two research projects from my master's in Munich, the statistics thesis behind my bachelor's, and models I wrote from scratch to understand them properly.</p>
+        <p>Two research projects from my master's in Munich, a hackathon build, the statistics thesis behind my bachelor's, and models I wrote from scratch to understand them properly.</p>
       </div>
     </section>
 
@@ -94,6 +93,25 @@
             <div><h3>Biggest challenge so far</h3><p>Parsing the transcriptions into structured JSON. I do not speak French, Italian or Spanish, let alone their medieval versions, and every manuscript followed its own, inconsistent XML conventions, so I could not rely on AI without it overlooking things.</p></div>
             <div><h3>Stack</h3><ul class="chips"><li class="chip">Python</li><li class="chip">XML/TEI</li><li class="chip">sentence embeddings</li><li class="chip">Hugging Face</li><li class="chip">Transformers</li></ul></div>
             <div class="links"><a class="board-link" href="https://alma.hadw-bw.de/" rel="noopener">Project page</a><span class="private">code private</span></div>
+          </div>
+        </article>
+
+        <article class="proj" id="vip">
+          <div>
+            <span class="k">hackaTUM 2026 · Avelios challenge · team of three</span>
+            <h2>Virtual patient for medical students</h2>
+            <p>The student talks to the patient, orders examinations and commits to a diagnosis, then gets a score and feedback on what they found and how they communicated.</p>
+            <ul>
+              <li>Collected real doctor-patient consultations from the <a class="board-link" href="https://github.com/babylonhealth/primock57" rel="noopener">PriMock57</a> dataset and parsed them into structured case files in the format the app needed.</li>
+              <li>Wrote the system prompts and disclosure rules that keep the patient from giving everything away: each fact comes out only when the student asks the right question, in plain language, and the diagnosis never reaches the patient's prompt.</li>
+              <li>Designed the scoring rubric for history taking and diagnosis.</li>
+            </ul>
+          </div>
+          <div class="proj-side">
+            <div><h3>Role</h3><p>Case data, disclosure rules and scoring. My teammates built the persona engine and the app.</p></div>
+            <div><h3>Biggest challenge</h3><p>Finding the right mix of system prompt and hard-coded rules, so that the conversation sounds natural and is still useful practice for a medical student.</p></div>
+            <div><h3>Stack</h3><ul class="chips"><li class="chip">Python</li><li class="chip">LLMs</li><li class="chip">FastAPI</li><li class="chip">JSON Schema</li><li class="chip">pytest</li></ul></div>
+            <div class="links"><a class="board-link" href="https://github.com/jovanv123/AVELIOS_Challenge_2026" rel="noopener">Code on GitHub</a></div>
           </div>
         </article>
 
@@ -148,8 +166,8 @@
           <article class="proj small">
             <span class="k">Statistics · this site</span>
             <h2>The race against me</h2>
-            <p>My 86 real reaction times, bootstrap resampling and 100,000 simulated races to set fair odds. Then you can try it.</p>
-            <div class="links"><a class="board-link" href="race.html#method">How it works</a></div>
+            <p>A ghost of me that dives with one of my 86 recorded reaction times. Every race you lose widens its pool of starts, and your odds of winning are computed exactly.</p>
+            <div class="links"><a class="board-link" href="race.html">Race me</a><a class="board-link" href="race.html#method">How it works</a></div>
           </article>
         </div>
       </div>

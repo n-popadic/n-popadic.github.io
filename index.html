@@ -6,7 +6,7 @@
   <title>Nikola Popadić</title>
   <meta name="description" content="Nikola Popadić, M.Sc. Statistics and Data Science student at LMU Munich. Statistics and machine learning.">
   <meta property="og:title" content="Nikola Popadić">
-  <meta property="og:description" content="Statistician with a machine learning focus, LMU Munich. Can you beat my 24.59?">
+  <meta property="og:description" content="Statistician with a machine learning focus, LMU Munich.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="img/hero.jpg">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -29,7 +29,6 @@
         <a href="projects.html">Projects</a>
         <a href="experience.html">Experience</a>
         <a href="about.html">About</a>
-        <a href="race.html">Race</a>
         <a href="#contact">Contact</a>
         <a class="cv" href="cv/Nikola_Popadic_CV.pdf" download>CV</a>
         <span class="theme" role="group" aria-label="Colour theme">
@@ -46,10 +45,10 @@
       <div class="container">
         <div class="intro">
           <div class="who-txt">
-            <span class="eyebrow"><span class="nw">M.Sc. Statistics &amp; Data Science ·</span> <span class="nw">LMU Munich</span></span>
+            <span class="eyebrow"><span class="eb-long"><span class="nw">M.Sc. Statistics &amp; Data Science ·</span> <span class="nw">LMU Munich</span></span><span class="eb-short">M.Sc. Statistics &amp; Data Science · LMU</span></span>
             <h1>Nikola Popadić</h1>
           </div>
-          <p class="lede">Statistician with a machine learning focus. I gather and prepare data, build models, integrate them into pipelines and&nbsp;measure how far to trust them.</p>
+          <p class="lede">Statistician and ML engineer in the making at LMU Munich.<br class="lede-br"> Agentic RAG for conflict monitoring, NLP on medieval texts.</p>
         </div>
 
         <figure class="photo">
@@ -57,7 +56,7 @@
         </figure>
 
         <div class="cards" aria-label="Sections">
-          <a class="teaser" href="projects.html"><div class="t-head"><span class="k">Projects</span><h3>Research &amp; statistics</h3></div><p>Agentic RAG, cross-lingual text alignment, and the swimming thesis.</p><span class="go">See projects</span></a>
+          <a class="teaser" href="projects.html"><div class="t-head"><span class="k">Projects</span><h3>Research &amp; statistics</h3></div><p>Agentic RAG, cross-lingual text alignment and a virtual patient.</p><span class="go">See projects</span></a>
           <a class="teaser" href="experience.html"><div class="t-head"><span class="k">Experience</span><h3>Computer vision &amp; NLP</h3></div><p>DunavNET ML internships and research with the Bavarian Academy of Sciences.</p><span class="go">See experience</span></a>
           <a class="teaser" href="about.html"><div class="t-head"><span class="k">About</span><h3>Novi Sad → Maryland → Munich</h3></div><p>Pool, coaching, a summer in the US and a master's at LMU.</p><span class="go">Read the story</span></a>
         </div>
@@ -76,31 +75,14 @@
       </div>
     </section>
 
-    <section class="duo" aria-label="Latest news and a quick race">
+    <section class="duo" aria-label="Latest news">
       <div class="container">
-        <div class="race" id="race" aria-labelledby="raceTitle">
-          <div class="race-head">
-            <h2 id="raceTitle">Can you beat my <b>24.59</b>?</h2>
-            <span class="tag">50 m freestyle</span>
-          </div>
-          <canvas id="pool" height="112" aria-label="Two-lane pool: Nikola in lane 1, you in lane 2"></canvas>
-          <div class="race-row">
-            <button class="btn red" id="mainBtn" type="button">Race me</button>
-            <div class="result" id="result" aria-live="polite">My ghost dives with one of my 86 recorded reaction times. Can you beat them?</div>
-          </div>
-          <span class="keys" id="keys">Wait for the beep, then dive with <kbd>Space</kbd>.</span>
-          <div class="foot">
-            <span class="counter" id="counter">Your races <b>0</b> · wins <b>0</b></span>
-            <a class="board-link" href="race.html">Put your name on the board</a>
-          </div>
-        </div>
-
         <div class="news">
           <h2 class="sec-title" id="newsTitle">Latest</h2>
           <!-- newest first; keep the latest 4–5 and drop older ones -->
           <ul class="news-list">
+            <li><time datetime="2026-11">Nov 2026</time><span>At hackaTUM, my team and I created <a class="board-link" href="projects.html#vip">virtual patients</a> powered by real medical data to help medical students practice their skills.</span></li>
             <li><time datetime="2026-11">Nov 2026</time><span>Renewed the Serbian Scholarship for Master's Studies at Leading World Universities for 2026/27.</span></li>
-            <li><time datetime="2026-11">Nov 2026</time><span>Accepted to hackaTUM, Munich.</span></li>
             <li><time datetime="2026-11">Nov 2026</time><span>Started an LMU consulting project on <a class="board-link" href="projects.html#rag">agentic RAG</a> with the Center for Crisis Early Warning.</span></li>
             <li><time datetime="2026-08">Aug 2026</time><span>Joined <a class="board-link" href="projects.html#alma">ALMA</a>, cross-lingual alignment of medieval texts for the Bavarian Academy of Sciences and Humanities.</span></li>
           </ul>
@@ -121,8 +103,6 @@
   </footer>
 
   <script src="js/theme.js"></script>
-  <script src="js/race-model.js"></script>
-  <script src="js/race-quick.js"></script>
   <script src="js/fit.js"></script>
 </body>
 </html>

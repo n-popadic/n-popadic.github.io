@@ -459,7 +459,7 @@ ul.chips, .proj ul.chips, .tl ul.chips { display: flex; flex-wrap: wrap; gap: 6p
 .hero .photo img { transform: scale(1.1); transform-origin: 58% 88%; }
 
 /* home: latest news next to the quick race, at the bottom */
-.duo .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 40px; padding-block: 0 72px; align-items: start; }
+.duo .container { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px 40px; padding-block: 0 72px; align-items: start; }
 .duo .rope { grid-column: 1 / -1; }
 .duo .news-list { margin-top: 18px; }
 @media (max-width: 900px) { .duo .container { grid-template-columns: minmax(0, 1fr); } }
@@ -479,3 +479,26 @@ ul.chips, .proj ul.chips, .tl ul.chips { display: flex; flex-wrap: wrap; gap: 6p
 /* home: the cards' rounded corners make them look indented, so they start ~0.15 cm further left than the intro text */
 @media (min-width: 901px) { .hero .cards { margin-left: -6px; } }
 table.board tr.nikola .nm { font-weight: 600; }
+
+/* home on phones: everything centred (intro, cards, numbers), and a shorter eyebrow that fits on one line */
+.hero .eyebrow .eb-short { display: none; }
+@media (max-width: 600px) {
+  .hero .eyebrow .eb-long { display: none; }
+  .hero .eyebrow .eb-short { display: inline; white-space: nowrap; }
+  .hero .intro { text-align: center; }
+  .hero .cards .teaser { text-align: center; justify-items: center; }
+  .hero .cards .t-head { align-items: center; justify-content: center; }
+  .stats div, .stats div:first-child, .stats div:nth-child(3) { padding-inline: 10px; text-align: center; justify-items: center; }
+}
+@media (max-width: 400px) { .hero .cards .teaser h3 { font-size: 18px; } }
+
+/* About on phones: centred like the home page, since both read as a story (Projects and Experience stay left-aligned) */
+@media (max-width: 600px) {
+  .about .page-head .container, .about .chapter > div { text-align: center; justify-items: center; }
+  .about .page-head p, .about .chapter p { margin-inline: auto; }
+  .about .endcta { justify-content: center; }
+  .about .chapter .k { font-size: 11px; letter-spacing: .06em; }
+}
+/* home intro: two even lines on laptops (the column is wide enough), balanced lines on phones */
+.hero .lede { max-width: none; }
+@media (max-width: 600px) { .hero .lede .lede-br { display: none; } .hero .lede { text-wrap: balance; } }
