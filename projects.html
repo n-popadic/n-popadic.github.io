@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Projects · Nikola Popadić</title>
+  <title>Projects | Nikola Popadić</title>
   <meta name="description" content="Projects by Nikola Popadić: agentic RAG for crisis early warning, cross-lingual text alignment, a statistics thesis on junior swimmers, and models built from scratch.">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <script>
@@ -11,7 +11,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Schibsted+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -49,7 +49,6 @@
   <main id="main">
     <section class="page-head inner">
       <div class="container">
-        <span class="eyebrow">Projects</span>
         <h1>Things I built.</h1>
       </div>
     </section>
@@ -59,7 +58,7 @@
 
         <article class="proj" id="rag">
           <div>
-            <span class="k">LMU consulting project · with Center for Crisis Early Warning</span>
+            <span class="k">LMU consulting project with the Center for Crisis Early Warning</span>
             <h2>Agentic RAG for conflict monitoring</h2>
             <p>A system that gathers information on armed conflicts from the internet, decides which sources to trust, and answers monitoring questions with cited evidence.</p>
             <ul>
@@ -70,15 +69,14 @@
           </div>
           <div class="proj-side">
             <div><h3>Role</h3><p>Research collaborator in an LMU consulting project</p></div>
-            <div><h3>Biggest challenge so far</h3><p>Finding quality data we are allowed to use. Many sites block crawlers in their robots.txt or forbid reuse in their terms of use, so every source has to be cleared before it goes in.</p></div>
-            <div><h3>Stack</h3><ul class="chips"><li class="chip">Python</li><li class="chip">LLMs</li><li class="chip">RAG</li><li class="chip">agents</li><li class="chip">web scraping</li></ul></div>
+            <div><h3>Biggest challenge so far</h3><p>Finding quality data we are allowed to use. News sites, structured conflict-event databases and Wikipedia each come with their own access rules and licences. Many sites block crawlers in their robots.txt or forbid reuse in their terms of use, so every source has to be cleared before it goes in, which decides what the system can draw on long before any model runs.</p></div>
             <div class="links"><span class="private">code private</span></div>
           </div>
         </article>
 
         <article class="proj" id="alma">
           <div>
-            <span class="k">LMU research · for Bavarian Academy of Sciences and Humanities</span>
+            <span class="k">LMU research for the Bavarian Academy of Sciences and Humanities</span>
             <h2>Aligning multilingual medieval surgical texts</h2>
             <p>The same medieval surgical treatises survive in French, Italian and Spanish versions. I build the pipeline that finds which passages correspond to each other.</p>
             <ul>
@@ -90,14 +88,13 @@
           <div class="proj-side">
             <div><h3>Role</h3><p>NLP research collaborator</p></div>
             <div><h3>Biggest challenge so far</h3><p>Parsing the transcriptions into structured JSON. I do not speak French, Italian or Spanish, let alone their medieval versions, and every manuscript followed its own, inconsistent XML conventions, so I could not rely on AI without it overlooking things.</p></div>
-            <div><h3>Stack</h3><ul class="chips"><li class="chip">Python</li><li class="chip">XML/TEI</li><li class="chip">sentence embeddings</li><li class="chip">Hugging Face</li><li class="chip">Transformers</li></ul></div>
             <div class="links"><a class="board-link" href="https://alma.hadw-bw.de/" rel="noopener">Project page</a><span class="private">code private</span></div>
           </div>
         </article>
 
         <article class="proj" id="vip">
           <div>
-            <span class="k">hackaTUM 2026 · Avelios challenge · team of three</span>
+            <span class="k">hackaTUM 2026, Avelios challenge, team of three</span>
             <h2>Virtual patient for medical students</h2>
             <p>The student talks to the patient, orders examinations and commits to a diagnosis, then gets a score and feedback on what they found and how they communicated.</p>
             <ul>
@@ -109,14 +106,13 @@
           <div class="proj-side">
             <div><h3>Role</h3><p>Case data, disclosure rules and scoring. My teammates built the persona engine and the app.</p></div>
             <div><h3>Biggest challenge</h3><p>Finding the right mix of system prompt and hard-coded rules, so that the conversation sounds natural and is still useful practice for a medical student.</p></div>
-            <div><h3>Stack</h3><ul class="chips"><li class="chip">Python</li><li class="chip">LLMs</li><li class="chip">FastAPI</li><li class="chip">JSON Schema</li><li class="chip">pytest</li></ul></div>
             <div class="links"><a class="board-link" href="https://github.com/jovanv123/AVELIOS_Challenge_2026" rel="noopener">Code on GitHub</a></div>
           </div>
         </article>
 
         <article class="proj" id="thesis">
           <div>
-            <span class="k">Bachelor thesis · University of Novi Sad · grade 1.0</span>
+            <span class="k">Bachelor thesis, University of Novi Sad, grade 1.0</span>
             <h2>Junior swimmers under old and new age rules</h2>
             <p>The junior category for girls moved from ages 14–17 to 15–18. I tested which version tracks the boys' junior development (15–18) more closely.</p>
             <ul>
@@ -135,7 +131,6 @@
               </div>
               <p>Progression slope relative to the boys. The old category is the closer match.</p>
             </div>
-            <div><h3>Stack</h3><ul class="chips"><li class="chip">Python</li><li class="chip">pandas</li><li class="chip">SciPy</li><li class="chip">statsmodels</li><li class="chip">BeautifulSoup</li><li class="chip">LaTeX</li></ul></div>
             <div class="links"><a class="board-link" href="https://github.com/n-popadic/swimming-data-analysis" rel="noopener">Code and thesis on GitHub</a></div>
           </div>
         </article>
@@ -163,7 +158,7 @@
             <div class="links"><a class="board-link" href="https://github.com/n-popadic/word2vec-numpy" rel="noopener">GitHub</a></div>
           </article>
           <article class="proj small">
-            <span class="k">Statistics · this site</span>
+            <span class="k">Statistics, this site</span>
             <h2>The race against me</h2>
             <p>A ghost of me that dives with one of my 86 recorded reaction times. Every race you lose widens its pool of starts, and your odds of winning are computed exactly.</p>
             <div class="links"><a class="board-link" href="race.html">Race me</a><a class="board-link" href="race.html#method">How it works</a></div>

@@ -292,7 +292,7 @@
       c.stroke();
     }
     if (!n) { c.fillStyle = tok("--muted"); c.font = "13px " + tok("--f-body"); c.textAlign = "center"; c.fillText("Your times will stack up here", m.l + pw / 2, m.t + ph / 2); }
-    document.getElementById("histNote").textContent = n ? n + " races · mean " + mean.toFixed(2) + " s" + (n > 1 ? " · sd " + sd.toFixed(2) : "") : "no races yet";
+    document.getElementById("histNote").textContent = n ? n + " races, mean " + mean.toFixed(2) + " s" + (n > 1 ? ", sd " + sd.toFixed(2) : "") : "no races yet";
   }
 
   function renderAll(latest) { renderStats(); renderBoard(latest); drawHist(); drawPoolChart(); }
@@ -441,7 +441,7 @@
       c.fillText("you", X(you) + (c.textAlign === "left" ? 4 : -4), m.t);
     }
     var pct = M.poolPct(tally.streak);
-    document.getElementById("poolNote").textContent = pct >= 100 ? "all 86 starts" : "fastest " + pct + "% · up to " + cut + " ms";
+    document.getElementById("poolNote").textContent = pct >= 100 ? "all 86 starts" : "fastest " + pct + "%, up to " + cut + " ms";
   }
 
   function drawStatic() { drawReactChart(); drawOddsChart(); drawComebackChart(); }
