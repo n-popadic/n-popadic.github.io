@@ -505,7 +505,7 @@ table.board tr.nikola .nm { font-weight: 600; }
 /* about: photos are narrower than their column, so push each one to the outer edge; the gap to the text is then the same on every chapter */
 .chapter figure { justify-self: end; }
 .chapter.flip figure { justify-self: start; }
-.chapter.flip { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+@media (min-width: 821px) { .chapter.flip { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); } }
 @media (max-width: 820px) { .chapter figure, .chapter.flip figure { justify-self: center; } }
 
 /* projects: no boxes, just rules above and below each project, like the Experience timeline */
